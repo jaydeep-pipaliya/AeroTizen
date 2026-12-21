@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.8.0](https://github.com/helalaou/AeroTizen/compare/launcher-v3.7.0...launcher-v3.8.0) (2026-12-21)
+
+
+### Features
+
+* **launcher:** add a Bluetooth devices page ([#444](https://github.com/helalaou/AeroTizen/issues/444)) ([264d335](https://github.com/helalaou/AeroTizen/commit/264d335250ec9a55d1e3684dc259b9da281586d9))
+* **launcher:** describe AeroTizen's features on the About page ([#462](https://github.com/helalaou/AeroTizen/issues/462)) ([f5cfdff](https://github.com/helalaou/AeroTizen/commit/f5cfdffd645509eaa75dd5333c73eb4c1c3379bd))
+* **launcher:** explain how All apps and Home relate ([#463](https://github.com/helalaou/AeroTizen/issues/463)) ([214938e](https://github.com/helalaou/AeroTizen/commit/214938ecf6f5efcc644cdffe22693a06ac8824b4))
+
+
+### Bug Fixes
+
+* **launcher:** add US and UK English ([#460](https://github.com/helalaou/AeroTizen/issues/460)) ([614a10e](https://github.com/helalaou/AeroTizen/commit/614a10e692f0371ba25e89336a48414c98934ff0))
+* **launcher:** call the app store tile Add or manage apps ([#461](https://github.com/helalaou/AeroTizen/issues/461)) ([694c8e4](https://github.com/helalaou/AeroTizen/commit/694c8e4d4eb8ca30f0b45fdac3b8f2514f8509ef))
+* **launcher:** fall back to other services for automatic weather location ([#468](https://github.com/helalaou/AeroTizen/issues/468)) ([1f03eca](https://github.com/helalaou/AeroTizen/commit/1f03eca9bf1ee271cd67195faf463117041798ef))
+* **launcher:** simplify the Continue Watching and Home apps hints ([#466](https://github.com/helalaou/AeroTizen/issues/466)) ([bacb1d7](https://github.com/helalaou/AeroTizen/commit/bacb1d718076c5e45169b587627fac643fb02739))
+
 ## [3.7.0](https://github.com/helalaou/AeroTizen/compare/launcher-v3.6.0...launcher-v3.7.0) (2026-12-15)
 
 
